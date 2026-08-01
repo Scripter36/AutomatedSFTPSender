@@ -10,7 +10,7 @@
   "author": "Scripter36 (1350adwx)",
   "license": "MIT",
   "dependencies": {
-    "chokidar": "^3.4.1",
+    "chokidar": "^5.0.0",
     "ssh2-sftp-client": "^3.1.0"
   },
   "devDependencies": {
