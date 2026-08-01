@@ -11,7 +11,7 @@
   "license": "MIT",
   "dependencies": {
     "chokidar": "^3.4.1",
-    "ssh2-sftp-client": "^3.1.0"
+    "ssh2-sftp-client": "^12.1.1"
   },
   "devDependencies": {
     "@types/chokidar": "^2.1.3",
